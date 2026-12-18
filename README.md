@@ -106,14 +106,14 @@ See the table below to see what versions are currently available:
 
 | Image tag         | Based on          | PHP Packages from                                                                               | S6-Overlay |
 | ----------------- | ----------------- | ----------------------------------------------------------------------------------------------- | ---------- |
-| 8.3               | Alpine Linux 3.24 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php83*&branch=v3.24&arch=x86_64) | Version 3  |
-| 8.3-rootless      | Alpine Linux 3.24 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php83*&branch=v3.24&arch=x86_64) | Version 3  |
-| 8.4               | Alpine Linux 3.24 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php84*&branch=v3.24&arch=x86_64) | Version 3  |
-| 8.4-rootless      | Alpine Linux 3.24 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php84*&branch=v3.24&arch=x86_64) | Version 3  |
-| 8.5               | Alpine Linux 3.24 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php85*&branch=v3.24&arch=x86_64) | Version 3  |
-| 8.5-rootless      | Alpine Linux 3.24 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php85*&branch=v3.24&arch=x86_64) | Version 3  |
-| 8.6-edge          | Alpine Linux 3.24 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php86*&branch=edge&arch=x86_64)  | Version 3  |
-| 8.6-edge-rootless | Alpine Linux 3.24 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php86*&branch=edge&arch=x86_64)  | Version 3  |
+| 8.3               | Alpine Linux 3.25 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php83*&branch=v3.25&arch=x86_64) | Version 3  |
+| 8.3-rootless      | Alpine Linux 3.25 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php83*&branch=v3.25&arch=x86_64) | Version 3  |
+| 8.4               | Alpine Linux 3.25 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php84*&branch=v3.25&arch=x86_64) | Version 3  |
+| 8.4-rootless      | Alpine Linux 3.25 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php84*&branch=v3.25&arch=x86_64) | Version 3  |
+| 8.5               | Alpine Linux 3.25 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php85*&branch=v3.25&arch=x86_64) | Version 3  |
+| 8.5-rootless      | Alpine Linux 3.25 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php85*&branch=v3.25&arch=x86_64) | Version 3  |
+| 8.6-edge          | Alpine Linux 3.25 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php86*&branch=edge&arch=x86_64)  | Version 3  |
+| 8.6-edge-rootless | Alpine Linux 3.25 | [Alpine Linux repo](https://pkgs.alpinelinux.org/packages?name=php86*&branch=edge&arch=x86_64)  | Version 3  |
 
 ### Overriding or extending the configuration
 
